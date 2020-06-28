@@ -53,6 +53,13 @@ class ActiveWalletViewController: UIViewController, UITableViewDelegate, UITable
         loadTable()
     }
     
+    @IBAction func createWallet(_ sender: Any) {
+        DispatchQueue.main.async { [unowned vc = self] in
+            vc.performSegue(withIdentifier: "createFullyNodedWallet", sender: vc)
+        }
+    }
+    
+    
     @IBAction func sendAction(_ sender: Any) {
         DispatchQueue.main.async { [unowned vc = self] in
             vc.performSegue(withIdentifier: "spendFromWallet", sender: vc)
