@@ -2,15 +2,15 @@
 
 Version 1.0
 
-Name: `$name`
+Name: `name`
 
-E-Mail: `$email`
+E-Mail: `email`
 
 Legal Jurisdiction: Wyoming, United States of America
 
 Project: https://github.com/Fonta1n3/FullyNoded/
 
-Date: `$date`
+Date: `date`
 
 ## Purpose
 
